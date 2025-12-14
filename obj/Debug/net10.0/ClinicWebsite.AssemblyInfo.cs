@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClinicWebsite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+82fcba409f9fe6cbd5db14870a74abf419b971ac")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClinicWebsite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClinicWebsite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

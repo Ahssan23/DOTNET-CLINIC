@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Desktop\\MERN-Clinic-Website\\ClinicWebsite.csproj": {}
+    "C:\\Users\\WarRaich Computer\\Documents\\projects\\encryption\\asp\\MERN-Clinic-Website\\ClinicWebsite.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Desktop\\MERN-Clinic-Website\\ClinicWebsite.csproj": {
+    "C:\\Users\\WarRaich Computer\\Documents\\projects\\encryption\\asp\\MERN-Clinic-Website\\ClinicWebsite.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Desktop\\MERN-Clinic-Website\\ClinicWebsite.csproj",
+        "projectUniqueName": "C:\\Users\\WarRaich Computer\\Documents\\projects\\encryption\\asp\\MERN-Clinic-Website\\ClinicWebsite.csproj",
         "projectName": "ClinicWebsite",
-        "projectPath": "C:\\Users\\user\\Desktop\\MERN-Clinic-Website\\ClinicWebsite.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Desktop\\MERN-Clinic-Website\\obj\\",
+        "projectPath": "C:\\Users\\WarRaich Computer\\Documents\\projects\\encryption\\asp\\MERN-Clinic-Website\\ClinicWebsite.csproj",
+        "packagesPath": "C:\\Users\\WarRaich Computer\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\WarRaich Computer\\Documents\\projects\\encryption\\asp\\MERN-Clinic-Website\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\WarRaich Computer\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -43,6 +43,26 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
